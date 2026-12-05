@@ -39,7 +39,16 @@ const FooterThree = () => {
                         </div>
                         <div className="col-md-6 col-xl-auto">
                             <div className="widget footer-widget">
-                                <h3 className="widget_title" style={{ fontSize: '18px', marginBottom: '12px',marginTop: '70px' }}>Follow Us</h3>
+                                <div className="footer-text" style={{ fontSize: '13px', lineHeight: 1.7, marginTop: '70px', marginBottom: '22px' }}>
+                                    <strong style={{ display: 'block', marginBottom: '6px' }}>Task-in Services B.V.</strong>
+                                    <span style={{ display: 'block' }}>Koolhovenstraat 1</span>
+                                    <span style={{ display: 'block' }}>3125 BT Schiedam</span>
+                                    <span style={{ display: 'block' }}>Netherlands</span>
+                                    <a href="tel:+31622812333" style={{ display: 'inline-block', marginTop: '8px', color: 'inherit', textDecoration: 'none' }}>
+                                        +31 6 22 81 23 33
+                                    </a>
+                                </div>
+                                <h3 className="widget_title" style={{ fontSize: '18px', marginBottom: '12px' }}>Follow Us</h3>
                                 <p className="footer-text" style={{ fontSize: '13px', marginBottom: '15px' }}>Stay connected with us on social media for the latest updates and news.</p>
                                 <div className="social-btn style3" style={{ marginTop: '15px' }}>
                                 <a href="https://www.linkedin.com/company/task-in-services/" target="_blank" rel="noopener noreferrer">
