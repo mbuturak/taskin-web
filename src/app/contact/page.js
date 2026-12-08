@@ -3,6 +3,7 @@ import HeaderFour from "~/sections/Common/Header/HeaderFour";
 import FooterThree from "~/sections/Common/Footer/FooterThree";
 import Scroll from "~/sections/Common/Scroll";
 import ContactForm from "~/sections/Common/ContactForm/ContactForm";
+import ContactOffices from "~/sections/Contact/ContactOffices";
 
 import "~/public/landing-assets/css/animate.css";
 import "~/public/landing-assets/css/font-awesome.min.css";
@@ -43,6 +44,7 @@ export default function ContactPage() {
                             </div>
                         </div>
                     </div>
+                    <ContactOffices />
                     <ContactForm theme="light" />
                 </div>
             </div>
